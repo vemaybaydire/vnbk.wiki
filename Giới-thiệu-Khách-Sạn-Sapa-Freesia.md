@@ -1,0 +1,14 @@
+<div class="panel-heading" style="background-color: whitesmoke; background-image: linear-gradient(rgb(245, 245, 245) 0px, rgb(232, 232, 232) 100%); background-repeat: repeat-x; border-bottom: 1px solid rgb(221, 221, 221); border-left-color: rgb(221, 221, 221); border-right-color: rgb(221, 221, 221); border-top-color: rgb(221, 221, 221); border-top-left-radius: 3px; border-top-right-radius: 3px; box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 10px 15px;">
+<a href="https://www.vietnambooking.com/khach-san-gia-re/khach-san-sapa-freesia.html">Giới thiệu Khách Sạn Sapa Freesia</a></div>
+<div class="panel-body" style="box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 15px;">
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khách sạn Freesia Sapa là&nbsp;<a href="http://www.vietnambooking.com/khach-san-gia-re" style="background: 0px 0px; box-sizing: border-box; color: #428bca; text-decoration-line: none;"><em style="box-sizing: border-box;"><span style="box-sizing: border-box; font-weight: 700;">khách sạn giá tốt</span></em></a>&nbsp;đạt tiêu chuẩn 4 sao Quốc tế. Khách sạn chỉ mới vừa đi vào hoạt động vào tháng 02/2017. Bởi vì tọa lạc tại vị trí lý tưởng, nên&nbsp;khách sạn là sự lựa chọn khá lý tưởng để du khách có thể&nbsp;di chuyển đến chợ Sapa khoảng 100 m và hồ SaPa khoảng 350 m.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khách sạn có tổng công tất cả là 86 phòng nghỉ được thiết kế tiện nghi, sang trọng, tất cả các phòng trong khách sạn đều có cửa sổ và nhìn ra núi Hàm Rồng hoặc hồ SaPa.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khách sạn còn cung cấp nhà hàng với sức chứa lên đến 200 khách chuyên cung cấp thực đơn phong phú cho khách Việt và khách nước ngoài. Bar ngoài trời là sự gợi ý không tồi khi bạn đang muốn lựa chọn một nơi vừa có thể thưởng thức cảnh đẹp vừa nhâm nhi một ly cocktail, café hoặc một vài nước uống yêu thích và cùng thả hồn theo khoảng trời bao la kia.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Còn nếu muốn được nghỉ ngơi tuyệt đối hay lựa chọn&nbsp;một loạt tiện nghi khác bao gồm: thư giãn tại phòng mát xa Spa, bể bơi 4 mùa, phòng tập gym giữ gìn vóc dáng nâng cao sức khỏe, phòng họp với sức chứa tối đa lên đến 80 chỗ ngồi cho các công ty có thể tổ chức sự kiện. Và với diện tích sân trống lên đến 1.200 m2 sẽ là sự lựa chọn tuyệt vời để cùng khách sạn tổ chức đốt lửa trại cho các đoàn từ 120 khách.</div>
+<div class="box-content-intro box-content-readmore" style="box-sizing: border-box;">
+</div>
+</div>
