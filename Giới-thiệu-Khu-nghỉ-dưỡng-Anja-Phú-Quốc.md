@@ -1,0 +1,14 @@
+<div class="panel-heading" style="background-color: whitesmoke; background-image: linear-gradient(rgb(245, 245, 245) 0px, rgb(232, 232, 232) 100%); background-repeat: repeat-x; border-bottom: 1px solid rgb(221, 221, 221); border-left-color: rgb(221, 221, 221); border-right-color: rgb(221, 221, 221); border-top-color: rgb(221, 221, 221); border-top-left-radius: 3px; border-top-right-radius: 3px; box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 10px 15px;">
+<a href="https://www.vietnambooking.com/khach-san-gia-re/khu-nghi-duong-anja-phu-quoc.html">Giới thiệu Khu nghỉ dưỡng Anja Phú Quốc</a></div>
+<div class="panel-body" style="box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 15px;">
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Tọa lạc ngay trên bờ biển xanh cát trắng nắng vàng thanh bình của xã Dương Tơ, khu nghỉ dưỡng Anja Phú Quốc cách&nbsp; Sân bay Quốc tế Phú Quốc khoảng 08 phút đi xe và chợ đêm Phú Quốc khoảng 13 phút đi xe.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khu nghỉ dưỡng được thiết kế theo dạng boutique cao cấp, nổi bật cùng kiến trúc nhà cổ của đồng bằng Bắc Bộ, nhà gian ba ngói tạo cảm giác gần gũi, thân thiện khi khách du lịch đến đây. Khu nghỉ dưỡng gồm có tổng cộng là 50 phòng &amp; bungalo/villa hướng biển. Tất cả các phòng tại khu nghỉ dưỡng đều được thiết kế với gạch bông, kết hợp trần gỗ tạo nên không gian ấm cúng, sang trọng. Villa tại khu nghỉ dưỡng được thiết kế theo dạng không gian mở, nên khi&nbsp;<a href="http://www.vietnambooking.com/khach-san-gia-re" style="background: 0px 0px; box-sizing: border-box; color: #428bca; text-decoration-line: none;"><em style="box-sizing: border-box;"><span style="box-sizing: border-box; font-weight: 700;">đặt phòng giá rẻ</span></em></a>&nbsp;tại đây, du khách có thể đắm chìm trong hoàng hôn đỏ vàng rực rỡ đẹp mê hồn của Đảo Ngọc.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Thêm vào đó, chuyến nghỉ dưỡng của du khách sẽ trở nên hoàn hảo hơn với dịch vụ tắm bùn khoáng nóng, mang lại cảm giác được thư giãn tuyệt đối, thoải mái nhất.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Đội ngũ nhân viên chuyên nghiệp, thân thiện và hiếu khách của khu nghỉ dưỡng sẽ chuyến cho chuyến du lịch của bạn trở nên tuyệt vời hơn. Khu nghỉ dưỡng Anja Phú Quốc hứa hẹn sẽ là điểm dừng chân lý tưởng cho các doanh nhân, gia đình và du khách trong và ngoài nước khi đến với “Đảo Ngọc” Phú Quốc – thành phố biển xinh đẹp và hoang sơ.</div>
+<div class="box-content-intro box-content-readmore" style="box-sizing: border-box;">
+</div>
+</div>
