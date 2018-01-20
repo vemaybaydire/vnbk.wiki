@@ -1,0 +1,18 @@
+<div class="panel-heading" style="background-color: whitesmoke; background-image: linear-gradient(rgb(245, 245, 245) 0px, rgb(232, 232, 232) 100%); background-repeat: repeat-x; border-bottom: 1px solid rgb(221, 221, 221); border-left-color: rgb(221, 221, 221); border-right-color: rgb(221, 221, 221); border-top-color: rgb(221, 221, 221); border-top-left-radius: 3px; border-top-right-radius: 3px; box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 10px 15px;">
+<a href="https://www.vietnambooking.com/khach-san-gia-re/khach-san-eden-plaza-da-nang.html">Giới thiệu Khách Sạn Eden Plaza Đà Nẵng</a></div>
+<div class="panel-body" style="box-sizing: border-box; color: #333333; font-family: sans-serif; font-size: 14px; padding: 15px;">
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khách sạn Eden Plaza Đà Nẵng nằm ở vị trí lý tưởng, ngay trung tâm thành phố Đà Nẵng, trong bán kính 2,7km là sân bay Quốc tế Đà Nẵng. Chỗ nghỉ này là lựa chọn lý tưởng dành cho mọi đối tượng du khách khi đến thành phố biển, bởi từ khách sạn rất thuận lợi để bạn tham quan, du lịch. Chỉ mất khoảng 5 đến 10 phút, quý khách có thể di chuyển đến Bảo tàng điêu khắc Chămpa, Cầu sông Hàn, cầu Rồng, bãi biển Mỹ Khê hoặc Ngũ Hành Sơn,…</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Khách sạn giá tốt ở Đà Nẵng – Eden Plaza được xây dựng theo tiêu chuẩn 4 sao quốc tế, có tất cả 110 phòng thiết kế hài hòa giữa lối kiến trúc Châu Âu cổ điển pha lẫn nét hiện đại, trang trọng, mang lại cảm giác ấn tượng mỗi khi bạn có dịp dừng chân bên bờ sông Hàn thơ mộng. Ngoài ra, các phòng ở đây được chia thành nhiều hạng phòng khác nhau, phù hợp với mọi đối tượng khách hàng. Mỗi phòng đều trang bị đầy đủ tiện nghi hiện đại như TV màn hình phẳng, điều hòa, tủ lạnh, bàn làm việc đi kèm phòng tắm khép kín,…</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Hơn nữa, tại tầng 2 của tiền sảnh khách sạn còn có nhà hàng cung cấp đầy đủ thực đơn Á, Âu phong phú, hấp dẫn dưới sự chế biến của các đầu bếp tài ba. Khách sạn Eden Plaza Đà Nẵng là nơi hoàn toàn lý tưởng để bạn lên kế hoạch tổ chức các buổi tiệc liên hoan, hội nghị hoặc sinh nhật ấm cúng,..</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Quầy bar tiền sảnh được thiết kế sang trọng với khuôn viên rộng, thoáng mát có sức chứa từ 20 đến 40 khách cả không gian trong và ngoài, tại đây bạn có thể ngắm nhìn con phố nhộn nhịp xe cộ ngược xuôi.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Bên cạnh đó, khi&nbsp;<span style="box-sizing: border-box; font-weight: 700;"><a href="https://www.vietnambooking.com/khach-san-gia-re" style="background: 0px 0px; box-sizing: border-box; color: #428bca; text-decoration-line: none;">đặt phòng khách sạn</a>&nbsp;Eden Plaza</span>, lễ tân khách sạn luôn sẵn sàng gợi ý cho bạn những điểm tham quan nổi tiếng ở Đà nẵng. Dù bạn đến đây để thư giãn hay làm gì thì Eden Plaza luôn là sự lựa chọn hoàn hảo.</div>
+<div style="background-color: white; box-sizing: border-box; margin-bottom: 10px; text-align: justify;">
+Nhanh tay book phòng khách sạn qua hệ thống đặt phòng trực tuyến của&nbsp;<em style="box-sizing: border-box;">Vietnambooking.com</em>, quý khách sẽ có cơ hội sở hữu phòng khách sạn với giá thấp nhất kèm nhiều dịch vụ chất lượng, ưu đãi.</div>
+<div class="box-content-intro box-content-readmore" style="box-sizing: border-box;">
+</div>
+</div>
