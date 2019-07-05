@@ -1,0 +1,3 @@
+Trung Quốc kỳ bí với thiên nhiên tươi đẹp, giàu di sản là điểm đến lý tưởng của du khách Việt Nam. Nếu thường xuyên theo dõi trên các trang web, bạn sẽ thấy đi du lịch Trung Quốc hiện đang là xu hướng. Vì vậy mà vấn đề xin visa Trung Quốc được rất nhiều du khách quan tâm. Trong bài viết hôm nay, Vietnam Booking sẽ hướng dẫn bạn kinh nghiệm xin visa du lịch Trung Quốc chi tiết.
+
+https://www.vietnambooking.com/visa/tin-tuc-visa/kinh-nghiem-xin-visa-du-lich-trung-quoc.html
