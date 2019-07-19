@@ -1,0 +1,3 @@
+Vào mùa du lịch cao điểm, Hàn Quốc lại đón hàng triệu lượt khách du lịch thập phương với mong muốn một lần được chiêm ngưỡng khung cảnh lãng mạn, nhẹ nhàng xứ sở kim chi mang. Visa Hàn Quốc cũng chính vì thế trở nên “sốt xình xịch” hơn bao giờ hết. Để quá trình xin visa du lịch Hàn Quốc thuận lợi, Vietnam Booking chia sẻ cho bạn kinh nghiệm và thông tin mới nhất ngay dưới đây
+
+https://www.vietnambooking.com/visa/tin-tuc-visa/kinh-nghiem-xin-visa-du-lich-han-quoc.html
