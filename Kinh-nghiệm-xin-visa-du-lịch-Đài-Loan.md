@@ -1,0 +1,3 @@
+Năm du lịch lên ngôi, Đài Loan trở thành “thánh địa” mới của du khách Việt. Vô vàn điểm đến xinh đẹp ở Taiwan cứ thế được các tín đồ check – in rần rần. Có lẽ vì vậy mà nhu cầu xin visa nhập cảnh Đài Loan đang ngày một tăng lên, và những ai lần đầu nộp đơn xin visa hẳn vô cùng bối rối. Để hiểu hơn về thủ tục, quy trình chuẩn bị các giấy tờ liên quan,… mời bạn tìm hiểu kinh nghiệm xin visa du lịch Đài Loan mà Vietnam Booking chia sẻ bên dưới.
+
+https://www.vietnambooking.com/visa/tin-tuc-visa/kinh-nghiem-xin-visa-du-lich-dai-loan.html
