@@ -1,0 +1,3 @@
+Công dân Việt Nam buộc phải có visa khi muốn nhập cảnh vào xứ sở xinh đẹp này. Nếu bạn đã có kế hoạch cho chuyến đi khám phá đất nước kim chi, nhưng chưa biết bắt đầu từ đâu với các thủ tục xin visa Hàn Quốc. Hãy đọc ngay những thông tin bổ ích mà Vietnam Booking chia sẻ dưới đây để nắm bắt được thông tin chuẩn bị cho chuyến đi của mình. 
+
+https://www.vietnambooking.com/visa/dich-vu-lam-visa-di-han-quoc.html
