@@ -1,0 +1,2 @@
+Món ăn trước tiên hoàn toàn có thể trả lời cho câu hỏi “ăn gì ở Côn Đảo” đó là cháo Hàu. Đây là món ăn vô cùng cung cấp nhiều dinh dưỡng mà bất kỳ người nào cũng sẽ thích thú thưởng thức. Hàu vốn được biết tới là hải sản đầy đủ dinh dưỡng nên khi sử dụng nấu cháo, du khách sẽ có thưởng thức vị ngọt của các con hàu béo núc, cùng vị thơm của cháo thêm chút tiêu, ngò, hành tím phi thơm, chao ôi tưởng chừng như “quên lối về”!. Vừa đủ tô cháo hàu cũng chỉ dao động từ 35.000 đồng – 50.000 đồng.
+Mua vé đi Côn Đảo tại https://bit.ly/3NGrAir thưởng thức Cháo Hàu
