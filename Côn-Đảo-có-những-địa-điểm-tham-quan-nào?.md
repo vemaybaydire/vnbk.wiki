@@ -1,0 +1,2 @@
+Côn Đảo là một trong quần đảo nằm ở ngoài khơi biển Nam Bộ trực thuộc tỉnh Bà Rịa – Vũng, lý lẽ lục địa khoảng 97 hải lý. Tại đây cũng nối liền với nhiều event lịch sử vẻ vang trong công cuộc giải phóng dân tộc. Và bây giờ, Côn Đảo vinh dự được đánh giá là một trong “12 hòn đảo bình an nhất châu Á” theo trang báo danh tiếng CNN. Vậy Côn Đảo với gì để tham quan?
+Nguồn https://bit.ly/3myozok
