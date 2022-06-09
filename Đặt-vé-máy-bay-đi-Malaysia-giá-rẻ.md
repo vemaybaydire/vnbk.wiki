@@ -1,0 +1,3 @@
+Malaysia là một quốc gia nằm ở khu vực Đông Nam Á. Lãnh thổ Malaysia chia thành 2 phần với 13 bang khác nhau. Bờ phía Tây được gọi là bán đảo Malaysia, là nơi tập trung của 11 trên tổng số 13 bang của quốc gia này, phía Bắc giáp Thái Lan, phía Nam giáp Singapore. Bờ phía Đông có 2 bang, được gọi là vùng hải đảo (bán đảo Borneo).
+
+Tham khảo giá vé và đặt ngay vé máy bay giá rẻ đi Malaysia tại https://bit.ly/3NOaL52
