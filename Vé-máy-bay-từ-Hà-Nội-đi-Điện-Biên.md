@@ -1,0 +1,2 @@
+Vé Máy Bay Hà Nội Điện Biên chỉ từ 99K. Cập nhật giá tốt nhất, giá tốt mọi chặng bay. Thanh toán dễ dàng, chính sách vé linh hoạt, hỗ trợ đặt vé 24/7. Tải app để giảm 15%
+Đặt vé tại https://bit.ly/3xkgubU
